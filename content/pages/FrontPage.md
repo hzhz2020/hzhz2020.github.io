@@ -11,7 +11,7 @@ save_as: index.html
 
 External links:
 <nbsp;>
-[[google scholar](https://scholar.google.com/citations?hl=en&user=txh41pQAAAAJ&view_op=list_works)]
+[[google scholar](https://scholar.google.com/citations?hl=en&user=_vk-pjEAAAAJ&view_op=list_works)]
 &#8226;
 [[linkedin](https://www.linkedin.com/in/zhe-huang-7aa065113/)]
 &#8226;
